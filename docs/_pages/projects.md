@@ -1,28 +1,29 @@
 ---
-
 layout: splash
 permalink: /projects/
-
 title: "Projects"
 
 header:
   overlay_color: "#601111"
-  overlay_image: 
-  actions:
-    - label: "Learn More <i class='fas fa-chevron-right'></i> "
-      url: "/experience/"
-excerpt: >
-  this is a project i've worked on!
+excerpt: "[Placeholder: one sentence about the kinds of projects you work on.]"
 
+# One entry per project card. Optional fields per card:
+#   image_path: /assets/images/project-name.jpg   (screenshot or figure)
+#   url: "https://github.com/..." or "/posts/some-post/"   (shows the button)
+#   btn_label: "View on GitHub"
 feature_row:
-  - image_path: 
-    alt: "customizable"
-    title: "Super customizable"
-    excerpt: "Everything from the menus, sidebars, comments, and more can be configured or set with YAML Front Matter."
-    url: "/experience/"
+  - title: "[Project Name]"
+    excerpt: "[Placeholder: what it is, what you built, and the tools you used.] *[Month Year]*"
     btn_class: "btn--primary"
     btn_label: "Learn more"
-
+  - title: "[Project Name]"
+    excerpt: "[Placeholder: what it is, what you built, and the tools you used.] *[Month Year]*"
+    btn_class: "btn--primary"
+    btn_label: "Learn more"
+  - title: "[Project Name]"
+    excerpt: "[Placeholder: what it is, what you built, and the tools you used.] *[Month Year]*"
+    btn_class: "btn--primary"
+    btn_label: "Learn more"
 ---
 
 {% include feature_row %}
