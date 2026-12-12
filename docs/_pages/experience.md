@@ -3,24 +3,20 @@ permalink: /experience/
 title: "Experience"
 header:
   overlay_color: "#0f5e8f"
-excerpt: "[Placeholder: one sentence summarizing your research and work experience.]"
+excerpt: "Undergraduate research in computational geophysics, focusing on seismic interpretation."
 ---
 
 <!--
   Copy one of the blocks below for each position, newest first.
 -->
 
-## [Role Title]
-**[Organization]**, [City, State] · *[Start Month Year] – [End Month Year or Present]*
+## Undergraduate Research Assistant 
+**Bureau of Economic Geology - TCCS**, Austin, TX · *June 2026 – August 2026*
 
-- [Placeholder: what you did, with the tools or methods you used]
-- [Placeholder: a result, outcome, or something you built]
+- Built a Madagascar-integrated global seismic image flattening algorithm in PyTorch using an automatic-differentiation-based optimization algorithm. 
+- Benchmarked the method against both plane-wave-destruction-based flattening methods and deep learning methods.
 
-## [Role Title]
-**[Organization]**, [City, State] · *[Start Month Year] – [End Month Year or Present]*
 
-- [Placeholder: what you did]
-- [Placeholder: a result or outcome]
 
 ---
 

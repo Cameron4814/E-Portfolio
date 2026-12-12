@@ -5,25 +5,27 @@ title: "Projects"
 
 header:
   overlay_color: "#601111"
-excerpt: "[Placeholder: one sentence about the kinds of projects you work on.]"
+excerpt: "A collection of my research and personal projects."
 
-# One entry per project card. Optional fields per card:
-#   image_path: /assets/images/project-name.jpg   (screenshot or figure)
+# One entry per project, newest first. Each shows as a full-width row.
+# Fields:
+#   image_path: /assets/images/projects/name.png   (screenshot or figure)
 #   url: "https://github.com/..." or "/posts/some-post/"   (shows the button)
 #   btn_label: "View on GitHub"
 feature_row:
-  - title: "[Project Name]"
-    excerpt: "[Placeholder: what it is, what you built, and the tools you used.] *[Month Year]*"
+  - image_path: /assets/images/projects/geoscience-hackathon-2025.png
+    alt: "Cameron Luo, Alex Zhurkevich, and Prof. Sergey Fomel with the project title slide at the 2025 Geoscience Hackathon"
+    title: "Evaluating Time Shifts for Seismic Monitoring with Coda-Wave Interferometry"
+    excerpt: >-
+      *2025 Geoscience Hackathon · October 2025*<br>
+      With teammate Alex Zhurkevich and mentor Prof. Sergey Fomel, I benchmarked methods
+      for measuring time shifts in passive seismic data, which reveal velocity changes caused by
+      fluids in subsurface reservoirs. We compared cross-correlation, dynamic time warping,
+      local similarity scanning, and plane-wave destruction on real data from Santa Ana and on a
+      synthetic dataset we built to check their accuracy.
+    url: "https://github.com/Cameron4814/Geoscience-Hackathon-2025"
     btn_class: "btn--primary"
-    btn_label: "Learn more"
-  - title: "[Project Name]"
-    excerpt: "[Placeholder: what it is, what you built, and the tools you used.] *[Month Year]*"
-    btn_class: "btn--primary"
-    btn_label: "Learn more"
-  - title: "[Project Name]"
-    excerpt: "[Placeholder: what it is, what you built, and the tools you used.] *[Month Year]*"
-    btn_class: "btn--primary"
-    btn_label: "Learn more"
+    btn_label: "View on GitHub"
 ---
 
-{% include feature_row %}
+{% include feature_row type="left" %}

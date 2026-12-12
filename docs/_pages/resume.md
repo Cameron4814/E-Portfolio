@@ -14,6 +14,4 @@ classes: wide
   <i class="fas fa-download"></i> Download PDF
 </a>
 
-<object data="{{ '/assets/pdfs/resume.pdf' | relative_url }}" type="application/pdf" width="100%" height="1100" style="margin-top: 1em;">
-  <p>Your browser can't display the PDF here. <a href="{{ '/assets/pdfs/resume.pdf' | relative_url }}">Open the resume</a> instead.</p>
-</object>
+<iframe src="{{ '/assets/pdfs/resume.pdf' | relative_url }}#toolbar=0&navpanes=0&view=FitH" title="Resume" style="display: block; width: 100%; height: auto; aspect-ratio: 8.5 / 11; border: 0; margin-top: 1em;"></iframe>
