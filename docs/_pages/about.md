@@ -13,7 +13,6 @@ I'm a current second-year undergraduate student at UT Austin studying Geophysics
 
 - Automated seismic interpretation
 - Machine learning for geophysics
-- Procedural Generation in Video Game Development
 
 ## Skills
 
