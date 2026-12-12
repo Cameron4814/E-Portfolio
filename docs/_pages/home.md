@@ -15,7 +15,6 @@ header:
       url: "/resume/"
 excerpt: >
   Undergraduate geophysics student at UT Austin.
-  [Placeholder: one sentence about what you work on or care about.]
 
 intro:
   - excerpt: "[Placeholder: a short welcome paragraph. Who you are, what this site is for, and what a visitor should look at first.]"
