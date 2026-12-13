@@ -17,7 +17,7 @@ excerpt: >
   Undergraduate geophysics student at UT Austin.
 
 intro:
-  - excerpt: "[Placeholder: a short welcome paragraph. Who you are, what this site is for, and what a visitor should look at first.]"
+  - excerpt: "Welcome! I'm a geophysics undergraduate at UT Austin interested in using machine learning and optimization to automate seismic interpretation. This site collects my research experience, projects, and resume."
 
 feature_row:
   - title: "Experience"

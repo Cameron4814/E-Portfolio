@@ -7,3 +7,7 @@ permalink: /posts/
 title: "Posts"
 subtitle: "Sorted by Year"
 ---
+
+{% if site.posts.size == 0 %}
+No posts yet. Notes and updates on my research, coursework, and projects will show up here.
+{% endif %}
